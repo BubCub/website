@@ -116,7 +116,6 @@ footer span { margin-right: auto; }
   .hero { grid-template-columns: 1fr; padding-bottom: 110px; }
   .arrival { max-width: 520px; margin-inline: 40px; }
   .slots { grid-template-columns: repeat(3, 1fr); }
-  .slot.blank:nth-of-type(n+3) { display: none; }
 }
 @media (max-width: 760px) {
   .top { height: 80px; }
